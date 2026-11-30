@@ -1,0 +1,25 @@
+{
+    "id": 0,
+    "jsonrpc": "2.0",
+    "result": [
+        {
+            "arch": "arm",
+            "arch_bits": 64,
+            "build_date": "20260210",
+            "computing_parameter_update": false,
+            "current_preset": {
+                "author": "Modartt",
+                "bank": "",
+                "comment": "A dark, intimate preset with a muted, atmospheric tone, perfect for emotive and cinematic playing.",
+                "instrument": "Grand B\u00f6sendorfer 280VC",
+                "mini_presets": {},
+                "name": "B\u00f6sendorfer VC Sombre"
+            },
+            "modified": false,
+            "plugin_type": "sta",
+            "product_name": "Pianoteq",
+            "vendor_name": "Modartt",
+            "version": "9.1.2"
+        }
+    ]
+}

@@ -6,10 +6,17 @@ export const dummyFunction = () => { };
 
 export const InputNumber = ({ dispatch = dummyFunction, param = {}, ...others }) => {
     const [paramValue, setParamValue] = useState(0);
+    const paramText = param?.text;
     useEffect(
-        () => {setParamValue(param.text.replace('+', ''))},
-        [param.text]
+        () => { if (paramText !== undefined) setParamValue(paramText.replace('+', '')) },
+        [paramText]
     );
+
+    //Not every instance of Pianoteq exposes every parameter (edition, version, or the effect loaded in a slot)
+    if (!param?.id) {
+        return null;
+    }
+
     const handleChange = (e) => {
         setParamValue(e.target.value);
     };

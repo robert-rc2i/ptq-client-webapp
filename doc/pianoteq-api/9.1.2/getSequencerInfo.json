@@ -1,0 +1,17 @@
+{
+    "id": 0,
+    "jsonrpc": "2.0",
+    "result": [
+        {
+            "description": "De Ridder - Sombre by Piet",
+            "duration": 21.51979166815678,
+            "is_paused": false,
+            "is_playing": false,
+            "is_recording": false,
+            "name": "Preset demo",
+            "path": "(builtin)",
+            "playback_speed": 1.0,
+            "position": 0.0
+        }
+    ]
+}
