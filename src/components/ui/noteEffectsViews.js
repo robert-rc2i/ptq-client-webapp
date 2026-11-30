@@ -48,7 +48,7 @@ export const ModulationView = ({ ctx, reducer }) => {
             </div>
             <div className="mt-3">
                 <RangeParameterViewController label="Phase" name="nfxModulationPhase" min={0} max={360} step={1} param={ctx.instrumentParameters.nfxModulationPhase} dispatch={reducer} apiCallback={PtqApi.setParameterAsText} />
-                <InputSwitch name="nfxModulationPhaseLocked" label="Phase lock" isChecked={Parameters.getSwitchToBooleanValue(ctx.instrumentParameters.nfxModulationPhaseLocked.text)} onClick={(v) => { PtqApi.setParameterSwitchValue(v, ctx.instrumentParameters.nfxModulationPhaseLocked, reducer) }} />
+                {ctx.instrumentParameters.nfxModulationPhaseLocked && <InputSwitch name="nfxModulationPhaseLocked" label="Phase lock" isChecked={Parameters.getSwitchToBooleanValue(ctx.instrumentParameters.nfxModulationPhaseLocked.text)} onClick={(v) => { PtqApi.setParameterSwitchValue(v, ctx.instrumentParameters.nfxModulationPhaseLocked, reducer) }} />}
             </div>
         </>
     );
